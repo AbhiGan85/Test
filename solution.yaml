@@ -1,0 +1,10 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: sap-login-screen-b5d8a
+  version: "1.0.0"
+  description: "SAP-branded login screen with username, password, and SAP logo using SAP UI5 Web Components"
+
+assets:
+  - ref: ./assets/login-screen-cap/asset.yaml

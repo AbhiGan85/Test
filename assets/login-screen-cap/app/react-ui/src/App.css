@@ -1,0 +1,109 @@
+/* SAP Horizon-inspired Login Page Styles */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: '72', 'SAP-icons', Arial, Helvetica, sans-serif;
+  background-color: #f2f4f7;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Full-page centered layout */
+.login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e8f0fe 0%, #f2f4f7 60%, #eaf4ff 100%);
+  padding: 1rem;
+}
+
+/* Login card */
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  background: #ffffff;
+}
+
+/* SAP Logo */
+.sap-logo {
+  width: 96px;
+  height: 48px;
+  margin-bottom: 0.5rem;
+}
+
+/* Title */
+.login-title {
+  font-size: 1.5rem !important;
+  font-weight: 700 !important;
+  color: #1d2d3e;
+  text-align: center;
+  display: block;
+}
+
+/* Subtitle */
+.login-subtitle {
+  font-size: 0.875rem !important;
+  color: #556b82;
+  text-align: center;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* Form field group */
+.field-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+/* Field error text */
+.field-error {
+  font-size: 0.75rem;
+  color: #bb0000;
+  margin-top: 2px;
+}
+
+/* Success message */
+.login-success {
+  font-size: 0.875rem !important;
+  color: #256f3a;
+  background: #f1faf4;
+  border: 1px solid #b5d9bf;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  width: 100%;
+  text-align: center;
+  display: block;
+}
+
+/* Forgot password link */
+.forgot-link {
+  font-size: 0.8125rem;
+  color: #0070f2;
+  text-decoration: none;
+  margin-top: 0.25rem;
+  transition: color 0.15s ease;
+}
+
+.forgot-link:hover {
+  color: #0040b0;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-card {
+    max-width: 100%;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
